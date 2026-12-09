@@ -1,5 +1,5 @@
 // Service worker mínimo: permite instalar o app. Os dados vêm sempre do servidor (nada fica guardado offline).
-const CACHE = "ariam-pu-v1";
+const CACHE = "ariam-pu-v2";
 const ESTATICOS = ["./", "index.html", "manifest.webmanifest", "icones/icone-192.png", "icones/icone-512.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ESTATICOS))); self.skipWaiting(); });
 self.addEventListener("activate", (e) => {
